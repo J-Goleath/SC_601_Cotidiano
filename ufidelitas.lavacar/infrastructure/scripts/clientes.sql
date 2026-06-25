@@ -1,0 +1,7 @@
+
+CREATE TABLE Clientes
+(
+	Id INT PRIMARY KEY,
+	Nombre NVARCHAR(100),
+	Telefono NVARCHAR(25)
+);

@@ -1,0 +1,52 @@
+﻿@model ufidelitas.lavacar.Entities.Motocicleta
+@{
+    ViewBag.Title = "Editar Motocicleta";
+}
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-success text-white">
+                    <h4 class="mb-0">Editar Motocicleta</h4>
+                </div>
+                <div class="card-body">
+                    @using (Html.BeginForm())
+                    {
+                        @Html.AntiForgeryToken()
+                        @Html.HiddenFor(x => x.Id)
+
+                        if (!ViewData.ModelState.IsValid)
+                        {
+                            @Html.ValidationSummary(false, "", new { @class = "alert alert-danger" })
+                        }
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                @Html.LabelFor(x => x.Placa)
+                                @Html.TextBoxFor(x => x.Placa, new { @class = "form-control" })
+                                @Html.ValidationMessageFor(x => x.Placa, "", new { @class = "text-danger" })
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                @Html.LabelFor(x => x.Marca)
+                                @Html.TextBoxFor(x => x.Marca, new { @class = "form-control" })
+                                @Html.ValidationMessageFor(x => x.Marca, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                @Html.LabelFor(x => x.Modelo)
+                                @Html.TextBoxFor(x => x.Modelo, new { @class = "form-control" })
+                                @Html.ValidationMessageFor(x => x.Modelo, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                        <hr />
+                        <div class="d-flex justify-content-end gap-2">
+                            <a href="@Url.Action("Index")" class="btn btn-secondary">Cancelar</a>
+                            <button type="submit" class="btn btn-success">Guardar Cambios</button>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

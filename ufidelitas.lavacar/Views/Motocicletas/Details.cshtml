@@ -1,0 +1,24 @@
+﻿@model ufidelitas.lavacar.Entities.Motocicleta
+@{
+    ViewBag.Title = "Detalle de Motocicleta";
+}
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-info text-white">
+                    <h4 class="mb-0">Detalle de Motocicleta</h4>
+                </div>
+                <div class="card-body">
+                    <p><strong>Id Interno:</strong> @Model.Id</p>
+                    <p><strong>Placa:</strong> @Model.Placa</p>
+                    <p><strong>Marca:</strong> @Model.Marca</p>
+                    <p><strong>Modelo:</strong> @Model.Modelo</p>
+                    <p><strong>Lavados Permitidos:</strong> Exterior</p>
+                    <hr />
+                    <a href="@Url.Action("Index")" class="btn btn-secondary">Volver al Listado</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

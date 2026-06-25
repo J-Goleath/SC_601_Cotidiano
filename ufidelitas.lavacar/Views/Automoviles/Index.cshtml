@@ -1,0 +1,71 @@
+﻿@using ufidelitas.lavacar.Entities
+@model IEnumerable<Automovil>
+@{
+    ViewBag.Title = "Automoviles";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="container mt-4">
+    @if (TempData["MensajeExito"] != null)
+    {
+        <div id="alertMensaje" class="alert alert-success alert-dismissible fade show" role="alert">
+            @TempData["MensajeExito"]
+        </div>
+    }
+    @if (TempData["MensajeError"] != null)
+    {
+        <div id="alertMensaje" class="alert alert-danger alert-dismissible fade show" role="alert">
+            @TempData["MensajeError"]
+        </div>
+    }
+    <div class="card shadow">
+        <div class="card-header bg-dark text-white">
+            <h4 class="mb-0">Automóviles Registrados</h4>
+        </div>
+        <div class="card-body">
+            <div class="mb-3">
+                <a href="@Url.Action("Create")" class="btn btn-primary">Registrar nuevo Automóvil</a>
+            </div>
+            <table class="table table-bordered table-striped table-hover">
+                <thead>
+                    <tr>
+                        <th>Placa</th>
+                        <th>Marca</th>
+                        <th>Modelo</th>
+                        <th class="text-end">Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var automovil in Model)
+                    {
+                        <tr>
+                            <td>@automovil.Placa</td>
+                            <td>@automovil.Marca</td>
+                            <td>@automovil.Modelo</td>
+                            <td class="text-end">
+                                <a href="@Url.Action("Details", new { id = automovil.Id })" class="btn btn-info btn-sm">Detalles</a>
+                                <a href="@Url.Action("Edit", new { id = automovil.Id })" class="btn btn-warning btn-sm">Editar</a>
+                                @using (Html.BeginForm("Delete", "Automoviles", new { id = automovil.Id }, FormMethod.Post, new { style = "display:inline;" }))
+                                {
+                                    @Html.AntiForgeryToken()
+                                    <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('Eliminar el automovil?');">Eliminar</button>
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+<script>
+    setTimeout(function () {
+        const alertElement = document.getElementById("alertMensaje");
+        if (alertElement) {
+            alertElement.style.transition = "opacity 1.5s";
+            alertElement.style.opacity = "0";
+            setTimeout(function () {
+                alertElement.remove();
+            }, 1500);
+        }
+    }, 5000);
+</script>

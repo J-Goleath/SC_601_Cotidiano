@@ -1,0 +1,55 @@
+﻿@using ufidelitas.lavacar.Entities
+@model Automovil
+@{
+    ViewBag.Title = "Registrar Automovil";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="mb-0">Registrar Automóvil</h4>
+                </div>
+                <div class="card-body">
+                    @using (Html.BeginForm("Create", "Automoviles", FormMethod.Post))
+                    {
+                        @Html.AntiForgeryToken()
+                        @Html.HiddenFor(s => s.Id)
+                        <input type="hidden" name="ClienteId" value="1" />
+
+                        if (!ViewData.ModelState.IsValid)
+                        {
+                            @Html.ValidationSummary(false, "", new { @class = "alert alert-danger" })
+                        }
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                @Html.LabelFor(s => s.Placa)
+                                @Html.TextBoxFor(s => s.Placa, new { @class = "form-control", placeholder = "ABC123" })
+                                @Html.ValidationMessageFor(s => s.Placa, "", new { @class = "text-danger" })
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                @Html.LabelFor(s => s.Marca)
+                                @Html.TextBoxFor(s => s.Marca, new { @class = "form-control", placeholder = "Toyota" })
+                                @Html.ValidationMessageFor(s => s.Marca, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                @Html.LabelFor(s => s.Modelo)
+                                @Html.TextBoxFor(s => s.Modelo, new { @class = "form-control", placeholder = "Corrolla" })
+                                @Html.ValidationMessageFor(s => s.Modelo, "", new { @class = "text-danger" })
+                            </div>
+                        </div>
+                        <hr />
+                        <div class="d-flex justify-content-end gap-2">
+                            <a href="@Url.Action("Index")" class="btn btn-secondary">Cancelar</a>
+                            <button type="submit" class="btn btn-primary">Guardar</button>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
