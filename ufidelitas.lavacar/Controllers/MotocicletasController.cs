@@ -8,6 +8,7 @@ using ufidelitas.lavacar.Entities;
 using ufidelitas.lavacar.infrastructure.DbContexts;
 using ufidelitas.lavacar.infrastructure.Repositories;
 using ufidelitas.lavacar.Models;
+using Serilog;
 
 namespace ufidelitas.lavacar.Controllers
 {
@@ -41,6 +42,11 @@ namespace ufidelitas.lavacar.Controllers
         [ValidateAntiForgeryToken]
         public ActionResult Create(Motocicleta motocicleta)
         {
+            if (_repository.ExistePlaca(motocicleta.Placa))
+            {
+                ModelState.AddModelError("Placa", "La placa ya se encuentra registrada en el sistema");
+            }
+
             if (ModelState.IsValid)
             {
                 _repository.Add(motocicleta);

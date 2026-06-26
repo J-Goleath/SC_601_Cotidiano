@@ -1,0 +1,21 @@
+2026-06-25 18:51:11.046 -06:00 [INF] Ingresando a Vehiculos
+2026-06-25 19:10:14.567 -06:00 [INF] Ejecutando: Automoviles/Index
+2026-06-25 19:10:22.025 -06:00 [INF] Ejecutando: Automoviles/Create
+2026-06-25 19:10:30.063 -06:00 [INF] Ejecutando: Automoviles/Create
+2026-06-25 19:10:31.070 -06:00 [INF] Automovil registrado exitosamente. Placa: MKV004, Id: 3
+2026-06-25 19:10:31.132 -06:00 [INF] Ejecutando: Automoviles/Index
+2026-06-25 19:10:36.454 -06:00 [INF] Ejecutando: Automoviles/Delete
+2026-06-25 19:10:36.635 -06:00 [INF] Automovil eliminado exitosamente. Placa: MKV004, Id: 3
+2026-06-25 19:10:36.656 -06:00 [INF] Ejecutando: Automoviles/Index
+2026-06-25 19:16:36.743 -06:00 [INF] Ejecutando: Automoviles/Index
+2026-06-25 19:16:55.213 -06:00 [INF] Ejecutando: Automoviles/Create
+2026-06-25 19:17:03.395 -06:00 [INF] Ejecutando: Automoviles/Create
+2026-06-25 19:17:04.278 -06:00 [INF] Automovil registrado exitosamente. Placa: MKV004, Id: 4
+2026-06-25 19:17:04.379 -06:00 [INF] Ejecutando: Automoviles/Index
+2026-06-25 19:17:05.709 -06:00 [INF] Ejecutando: Automoviles/Edit
+2026-06-25 19:17:08.696 -06:00 [INF] Ejecutando: Automoviles/Edit
+2026-06-25 19:17:08.759 -06:00 [INF] Automovil actualizado exitosamente. Placa: MKV004, Id: 4
+2026-06-25 19:17:08.776 -06:00 [INF] Ejecutando: Automoviles/Index
+2026-06-25 19:17:12.785 -06:00 [INF] Ejecutando: Automoviles/Delete
+2026-06-25 19:17:12.816 -06:00 [INF] Automovil eliminado exitosamente. Placa: MKV004, Id: 4
+2026-06-25 19:17:12.827 -06:00 [INF] Ejecutando: Automoviles/Index

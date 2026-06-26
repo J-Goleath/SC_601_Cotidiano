@@ -1,11 +1,9 @@
-﻿extern alias efalias;
+﻿using System.CodeDom.Compiler;
+using System.Data.Entity.Migrations.Infrastructure;
+using System.Resources;
 
 namespace ufidelitas.lavacar.Migrations
 {
-    using System.CodeDom.Compiler;
-    using IMigrationMetadata = efalias::System.Data.Entity.Migrations.Infrastructure.IMigrationMetadata;
-    using System.Resources;
-
     [GeneratedCode("EntityFramework.Migrations", "6.5.2")]
     public sealed partial class InitialCreate : IMigrationMetadata
     {

@@ -13,8 +13,7 @@ namespace ufidelitas.lavacar.infrastructure.Repositories
 
         public bool ExistePlaca(string placa)
         {
-            return Context.Vehiculos.Any
-                        (s => s.Placa.Equals(placa, StringComparison.OrdinalIgnoreCase));
+            return Context.Vehiculos.Any(s => s.Placa.Equals(placa, StringComparison.OrdinalIgnoreCase));
         }
     }
 }

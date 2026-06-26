@@ -1,20 +1,19 @@
-﻿extern alias efalias;
+﻿using System;
+using System.Data.Entity;
+using System.Data.Entity.Migrations;
+using System.Linq;
+using ufidelitas.lavacar.infrastructure.DbContexts;
 
 namespace ufidelitas.lavacar.Migrations
 {
-    using efalias::System.Data.Entity.Migrations;
-    using System;
-    using System.Linq;
-    using DbMigrationsConfiguration = efalias::System.Data.Entity.Migrations.DbMigrationsConfiguration;
-
-    internal sealed class Configuration : DbMigrationsConfiguration<ufidelitas.lavacar.infrastructure.DbContexts.LavacarContext>
+    internal sealed class Configuration : DbMigrationsConfiguration<LavacarContext>
     {
         public Configuration()
         {
             AutomaticMigrationsEnabled = false;
         }
 
-        protected override void Seed(ufidelitas.lavacar.infrastructure.DbContexts.LavacarContext context)
+        protected override void Seed(LavacarContext context)
         {
         }
     }

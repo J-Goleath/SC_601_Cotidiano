@@ -1,0 +1,10 @@
+2026-06-25 17:00:39.836 -06:00 [INF] Aplicacion Lavacar iniciada correctamente
+2026-06-25 17:03:41.618 -06:00 [INF] Aplicacion Lavacar iniciada correctamente
+2026-06-25 17:48:39.785 -06:00 [INF] Aplicacion Lavacar iniciada correctamente
+2026-06-25 17:51:27.386 -06:00 [INF] Aplicacion Lavacar iniciada correctamente
+2026-06-25 17:55:22.343 -06:00 [INF] Aplicacion Lavacar iniciada correctamente
+2026-06-25 17:57:56.658 -06:00 [INF] Aplicacion Lavacar iniciada correctamente
+2026-06-25 18:00:11.833 -06:00 [INF] Aplicacion Lavacar iniciada correctamente
+2026-06-25 18:25:38.166 -06:00 [INF] Aplicacion Lavacar iniciada correctamente
+2026-06-25 18:26:06.681 -06:00 [INF] Automovil registrado exitosamente. Placa: MKV004, Id: 1
+2026-06-25 18:26:13.018 -06:00 [INF] Automovil eliminado exitosamente. Placa: MKV004, Id: 1

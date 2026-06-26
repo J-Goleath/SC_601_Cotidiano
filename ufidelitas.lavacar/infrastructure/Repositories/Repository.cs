@@ -1,9 +1,9 @@
-﻿extern alias efalias;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Linq.Expressions;
 using System.Web;
+using System.Data.Entity;
 using ufidelitas.lavacar.infrastructure.DbContexts;
 
 namespace ufidelitas.lavacar.infrastructure.Repositories
@@ -12,7 +12,7 @@ namespace ufidelitas.lavacar.infrastructure.Repositories
         where T : class
     {
         protected readonly LavacarContext Context;
-        protected readonly efalias::System.Data.Entity.DbSet<T> DbSet;
+        protected readonly DbSet<T> DbSet;
 
         public Repository(LavacarContext context)
         {
@@ -49,7 +49,7 @@ namespace ufidelitas.lavacar.infrastructure.Repositories
 
         public void Update(T entity)
         {
-            Context.Entry(entity).State = efalias::System.Data.Entity.EntityState.Modified;
+            Context.Entry(entity).State = EntityState.Modified;
             Context.SaveChanges();
         }
     }
